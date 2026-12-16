@@ -1,9 +1,8 @@
 <h1 align="center">Hi 👋, I'm Keno</h1>
 <h3 align="center">A passionate cloud engineer from Germany</h3>
 
-- 💬 Ask me about **azure, devops, serverless**
+- 💬 Ask me about **azure, devops, ai, serverless**
 - 🔭 I’m currently **in-company**
-- 😄 Pronouns: **he/him**
 - 📫 How to reach me **mail@coldewey.dev**
 - 📰 More information: **<a href="https://coldewey.dev" >coldewey.dev</a>**
 
