@@ -3,7 +3,6 @@
 
 - 💬 Ask me about **azure, devops, ai, serverless**
 - 🔭 I’m currently **in-company**
-- 📫 How to reach me **mail@coldewey.dev**
 - 📰 More information: **<a href="https://coldewey.dev" >coldewey.dev</a>**
 
 <h3 align="left">Connect with me:</h3>
